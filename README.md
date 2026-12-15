@@ -21,6 +21,11 @@ A curated collection of specialized skills for AI coding agents. Each skill pack
 | [elizaOS Runtime Diagnostics](./elizaos-runtime-diagnostics) | Safely investigate startup, plugin, database, service, and model readiness failures with offline configuration-presence checks | AI Agents |
 | [GitHub](./github) | GitHub operations via `gh` CLI — issues, PRs, CI runs, code review, and API queries | Developer Tools |
 | [GitHub CI](./github-ci) | Write and maintain GitHub Actions CI workflows, triggers, runners, and caching | CI/CD |
+| [Godot 2D Games](./godot/godot-2d-games) | Player movement patterns, enemies and spawners, HUD, tilemaps, cameras, and the full 2D game loop | Game Development |
+| [Godot 3D Games](./godot/godot-3d-games) | CharacterBody3D movement, physics layers, lights, materials, environment, and GridMap levels | Game Development |
+| [Godot GDScript](./godot/godot-gdscript) | Script anatomy, lifecycle callbacks, signals, exports, and offline syntax checking | Game Development |
+| [Godot MCP](./godot/godot-mcp) | Drive the Coding-Solo godot-mcp server — scene building, runs, debug output, and version-skew workarounds | Game Development |
+| [Godot Project Setup](./godot/godot-project-setup) | Bootstrap project.godot, input actions, autoloads, display settings, and asset import | Game Development |
 | [Herdr Plugin Builder](./herdr-plugin-builder) | Build, validate, and publish Herdr plugins — manifests, actions, event hooks, panes, and link handlers for the Herdr terminal multiplexer | Developer Tools |
 | [Helm](./helm) | Package and deploy Kubernetes applications with Helm charts and releases | DevOps |
 | [kubectl](./kubectl) | Manage Kubernetes resources, contexts, and workloads with kubectl | DevOps |
